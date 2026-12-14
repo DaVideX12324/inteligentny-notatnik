@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.vscode/
+
+# bazy z prywatnymi notatkami nie trafiają do repozytorium (dane demo: data/notatki_demo.json)
+*.db
+*.db-journal
