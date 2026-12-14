@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Wykład: transakcje w SQLite",
+    "content": "Transakcja grupuje kilka poleceń w jedną całość: albo zapiszą się wszystkie, albo żadne.\nBEGIN rozpoczyna transakcję, COMMIT ją zatwierdza, a ROLLBACK cofa wszystkie zmiany od BEGIN.\nW Pythonie połączenie trzeba zamknąć jawnie: blok with sqlite3.connect(...) tylko zatwierdza transakcję, ale nie zamyka pliku.\nParametry zapytań przekazujemy osobno (znaki zapytania), dzięki czemu apostrof w tekście nie psuje zapytania i nie da się wstrzyknąć SQL.\nNa kolokwium: różnica między DELETE a DROP TABLE oraz do czego służy ON DELETE CASCADE."
+  },
+  {
+    "title": "Spotkanie zespołu projektowego – 9 grudnia",
+    "content": "Obecni: Ania, Bartek, Kasia.\nUstalenia:\n- Bartek kończy ekran logowania do piątku 12.12.\n- Kasia przygotowuje dane testowe (min. 50 rekordów) do środy.\n- Ania pisze README i instrukcję instalacji.\nRyzyko: serwer testowy bywa niedostępny po 22:00.\nNastępne spotkanie: wtorek 16.12, godz. 18:00, sala 204."
+  },
+  {
+    "title": "Zakupy u O'Briena",
+    "content": "Zażółć gęślą jaźń – test polskich znaków.\nKupić: mleko 2%, chleb żytni, jabłka (1,5 kg), kawa ziarnista.\nSklep pana O'Briena zamykają o 19:00."
+  },
+  {
+    "title": "Pomysły na prezenty",
+    "content": "Dla taty: książka o historii lotnictwa albo zestaw wkrętaków.\nDla siostry: słuchawki bezprzewodowe, budżet do 300 zł.\nDla babci: kalendarz ze zdjęciami rodziny – zdjęcia wybrać do 15.12."
+  }
+]
